@@ -1,0 +1,6 @@
+src/config.js
+src/app.js
+src/server.js
+src/seed.js
+node_modules
+.env
